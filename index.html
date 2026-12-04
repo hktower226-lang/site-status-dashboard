@@ -18,7 +18,7 @@ let DATA,sheet='',branch='전체',q='';const order=['전체','중부','남부','
   });
 }
 const BRANCH_BLIND_UNTIL=Date.parse('2026-12-05T00:00:00+09:00'); // Next Friday (Dec 4) end, Korea time
-function isTempBlinded(b){return b==='중부'&&Date.now()<BRANCH_BLIND_UNTIL}
+function isTempBlinded(b){return false}
 function blindNotice(b){
  const all=b==='전체';
  const target=all?'중부지부':b+'지부';
